@@ -1,0 +1,9 @@
+session,matched_speaker_accuracy,scored_frames,label_mapping
+ES2004a,0.48155737704918034,488,"{""Speaker 4"": ""A"", ""Speaker 1"": ""B"", ""Speaker 3"": ""C"", ""Speaker 2"": ""D""}"
+ES2004b,0.8686599038974907,1873,"{""Speaker 2"": ""A"", ""Speaker 4"": ""B"", ""Speaker 3"": ""C"", ""Speaker 1"": ""D""}"
+ES2004c,0.6019945602901179,1103,"{""Speaker 2"": ""A"", ""Speaker 3"": ""B"", ""Speaker 4"": ""C"", ""Speaker 1"": ""D""}"
+ES2004d,0.48695652173913045,460,"{""Speaker 1"": ""A"", ""Speaker 4"": ""B"", ""Speaker 3"": ""C"", ""Speaker 2"": ""D""}"
+ES2014a,0.6239316239316239,1170,"{""Speaker 1"": ""A"", ""Speaker 3"": ""B"", ""Speaker 2"": ""C"", ""Speaker 4"": ""D""}"
+ES2014b,0.47491995731056563,937,"{""Speaker 2"": ""A"", ""Speaker 3"": ""B"", ""Speaker 1"": ""C"", ""Speaker 4"": ""D""}"
+ES2014c,0.5245153933865451,877,"{""Speaker 1"": ""A"", ""Speaker 4"": ""B"", ""Speaker 2"": ""C"", ""Speaker 3"": ""D""}"
+ES2014d,0.6957818491691521,2347,"{""Speaker 1"": ""A"", ""Speaker 3"": ""B"", ""Speaker 2"": ""C"", ""Speaker 4"": ""D""}"

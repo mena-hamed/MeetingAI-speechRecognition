@@ -1,0 +1,14 @@
+streamlit
+torch
+torchaudio
+transformers
+accelerate
+soundfile
+librosa
+numpy
+pandas
+matplotlib
+scikit-learn
+speechbrain
+jiwer
+python-dotenv

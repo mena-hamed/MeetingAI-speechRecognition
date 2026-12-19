@@ -1,0 +1,10 @@
+{
+    "test_examples": 894,
+    "baseline_test_wer": 0.35393386545039907,
+    "fine_tuned_test_wer": 0.24093500570125428,
+    "relative_wer_reduction_percent": 31.92654639175257,
+    "baseline_total_inference_seconds": 148.25834900598875,
+    "fine_tuned_total_inference_seconds": 252.89748979699198,
+    "baseline_average_inference_seconds": 0.16583707942504333,
+    "fine_tuned_average_inference_seconds": 0.28288309820692614
+}
